@@ -39,7 +39,7 @@
             <span class="description">{{ DESCRIPTION }} </span>
             <!-- <span class="feed"><a href="">RSS</a> | <a href="">Atom</a></span> -->
                 {% if pages|length > 0 %}
-		    <b>Pages</b>:
+                    <b>Pages</b>:
                     <ul>
                     {% for page in pages %}
                         <li><a href="{{ SITEURL }}/{{ page.url }}">{{ page.title }}</a></li>
@@ -47,7 +47,7 @@
                     </ul>
                 {% endif %}
                 {% if categories|length > 0 %}
-		    <b>Categories</b>:
+                    <b>Categories</b>:
                     <ul>
                     {% for category, articles in categories %}
                         <li><a href="{{ SITEURL }}/{{ category.url }}">{{ category }}</a></li>
@@ -55,7 +55,7 @@
                     </ul>
                 {% endif %}
                 {% if tags|length > 0 %}
-		    <b>Tags</b>:
+                    <b>Tags</b>:
                     <ul>
                     {% for tag, articles in tags %}
                         <li><a href="{{ SITEURL }}/{{ tag.url }}">{{ tag }}</a></li>
@@ -69,12 +69,12 @@
                 {% for page in pages %}
                     <a href="{{ SITEURL }}/{{ page.url }}">{{ page.title }}</a>{% if not loop.last %} ::{% endif %}
                 {% endfor %}
-		</br>
+                <br />
                 {% if categories|length > 0 %}
                     <a href="{{ SITEURL }}/categories.html">Categories</a>
                 {% endif %}
                 {% if categories|length > 0 and tags|length > 0 %}
-		 :: 
+                    :: 
                 {% endif %}
                 {% if tags|length > 0 %}
                     <a href="{{ SITEURL }}/tags.html">Tags</a>
